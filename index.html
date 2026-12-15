@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loïc Mounoussamy – Portfolio</title>
+<meta name="description" content="Portfolio de Loïc Mounoussamy, étudiant en BTS SIO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Loïc Mounoussamy – accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><text x="16" y="21.5" text-anchor="middle">LM</text></svg>
+      <span>Loïc Mounoussamy</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="a-propos.html">Qui suis-je</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu" class="page">
+<section class="hero">
+<pre class="code-bg" aria-hidden="true"><span class="k">const</span> projet = <span class="s">"Refonte du site MS2R"</span>;
+<span class="k">const</span> etapes = [<span class="s">"design"</span>, <span class="s">"développement"</span>, <span class="s">"mise en ligne"</span>];
+
+etapes.<span class="k">forEach</span>(etape =&gt; {
+  liste.innerHTML += <span class="s">`&lt;li&gt;${etape}&lt;/li&gt;`</span>;
+});
+
+<span class="k">SELECT</span> titre, annee
+<span class="k">FROM</span> projets
+<span class="k">WHERE</span> formation = <span class="s">'BTS SIO'</span>
+<span class="k">ORDER BY</span> annee <span class="k">DESC</span>;
+
+<span class="k">const</span> portfolio = {
+  nom: <span class="s">"Loïc Mounoussamy"</span>,
+  formation: <span class="s">"BTS SIO"</span>,
+  recherche: <span class="s">"stage / alternance"</span>
+};
+
+<span class="c">/* mise en page */</span>
+.page { <span class="k">animation</span>: enter .5s; }
+&lt;<span class="k">section</span> <span class="s">id="projets"</span>&gt;
+
+<span class="k">commit</span> -m <span class="s">"mise en ligne du site"</span></pre>
+
+  <div class="wrap">
+    <h1>Loïc Mounoussamy</h1>
+    <p class="role">Étudiant en BTS Services Informatiques aux Organisations. Je conçois des solutions utiles et bien finies, de l’analyse du besoin à la mise en ligne.</p>
+    <div class="actions">
+      <a class="btn light" href="projets.html">Voir mes projets</a>
+      <a class="btn outline" href="contact.html">Me contacter</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2 class="section-title">Compétences</h2>
+  <ul class="tags">
+  <li class="tag">HTML</li>
+  <li class="tag">JavaScript</li>
+  <li class="tag">PHP</li>
+  <li class="tag">SQL</li>
+  <li class="tag">Gestion de projet</li>
+</ul>
+
+  <ul class="rows">
+    <li>
+      <a href="a-propos.html">
+        <strong>Qui suis-je</strong>
+        <span>Mon parcours, mes formations et mes qualités.</span>
+      </a>
+    </li>
+    <li>
+      <a href="projets.html">
+        <strong>Projets</strong>
+        <span>La refonte du site de la MS2R et la gestion de son parc informatique.</span>
+      </a>
+    </li>
+    <li>
+      <a href="stages.html">
+        <strong>Stages</strong>
+        <span>Mes expériences en entreprise et en association.</span>
+      </a>
+    </li>
+    <li>
+      <a href="contact.html">
+        <strong>Contact</strong>
+        <span>Un stage, une alternance ou une question : écrivez-moi.</span>
+      </a>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Loïc Mounoussamy</span>
+    <a href="mentions-legales.html">Mentions légales</a>
+  </div>
+</footer>
+
+</body>
+</html>
